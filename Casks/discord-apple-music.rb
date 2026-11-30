@@ -1,8 +1,8 @@
 cask "discord-apple-music" do
-  version "0.2.3"
-  sha256 "f14923c9eb092742d752fea4521a3c6fb31a4bbeab6077c455c143f220ea4cf8"
+  version "0.2.4"
+  sha256 "bb55c342d6ff3c7df5981744c828e3e02fb7c4364b127725ca9aff0a2577cb9d"
 
-  url "https://github.com/Juan-Motta/discord-apple-music/releases/download/v0.2.3/DiscordAppleMusic-0.2.3-macos.zip"
+  url "https://github.com/Juan-Motta/discord-apple-music/releases/download/v0.2.4/DiscordAppleMusic-0.2.4-macos.zip"
   name "Discord Apple Music"
   desc "Show Apple Music playback as a Discord \"Listening to\" Rich Presence"
   homepage "https://github.com/Juan-Motta/discord-apple-music"
