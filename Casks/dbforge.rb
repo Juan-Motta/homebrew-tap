@@ -1,6 +1,6 @@
 cask "dbforge" do
-  version "0.5.2"
-  sha256 "67b5447dc7acedd5dd4f8ff9c2272e68e40c535db1c668d46c8bbcc06c2bcab7"
+  version "0.6.0"
+  sha256 "d44907b5ee54a4cb8380e697fca0fbba1ed807eda308ffe0a09eeb1ac78714cf"
 
   url "https://github.com/Juan-Motta/dbforge/releases/download/v#{version}/DBForge-#{version}.dmg"
   name "DBForge"
